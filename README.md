@@ -39,7 +39,7 @@ spotify-clone/
 
 ## 📬 Contact
 
-If you have any suggestions or feedback, feel free to connect with me: **\[nihaldangi]**
+If you have any suggestions or feedback, feel free to connect with me: **[nihaldangi281@gmail.com]**
 
 ---
 
